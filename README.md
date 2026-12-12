@@ -66,9 +66,26 @@ Jarvis-FootBall 是一个足球赛事数据与 AI 分析平台。你可以从赛
 
 ## 界面预览
 
-以下为历史 V2.0 界面，仅作产品演进参考；V2.5 当前界面请访问官网。
+以下为 V2.5 部分界面截图（2026 年 12 月），实际内容与开放状态以官网为准。
+
+**赛事广场**：按日期与状态浏览比赛，展开查看分析入口。
+
+![Jarvis-FootBall V2.5 赛事广场](static/preview-v2.5-plaza.jpg)
+
+**模拟打票**：浏览北单赛事赔率并整理自己的方案。
+
+![Jarvis-FootBall V2.5 模拟打票](static/preview-v2.5-bjdc.jpg)
+
+**方案大厅**：按分类浏览精选方案。
+
+![Jarvis-FootBall V2.5 方案大厅](static/preview-v2.5-plan-hall.jpg)
+
+<details>
+<summary>历史 V2.0 界面（仅作产品演进参考）</summary>
 
 ![Jarvis-FootBall 历史 V2.0 界面](static/preview-v2.png)
+
+</details>
 
 ## 公开记录与结果解读
 
