@@ -6,7 +6,7 @@
 
 Football Analytics · Match Insights · Soccer Data
 
-[🌐 访问官网](https://www.jarvis-ai-club.com) · [🏟️ 赛事广场](https://www.jarvis-ai-club.com/#/aiFoot) · [🧭 模型大厅](https://www.jarvis-ai-club.com/#/models) · [🌍 全球赛事](https://www.jarvis-ai-club.com/#/data-center) · [📋 本月更新](docs/updates/2026-10.md)
+[🌐 访问官网](https://www.jarvis-ai-club.com) · [🏟️ 赛事广场](https://www.jarvis-ai-club.com/#/aiFoot) · [🧭 模型大厅](https://www.jarvis-ai-club.com/#/models) · [🌍 全球赛事](https://www.jarvis-ai-club.com/#/data-center) · [📋 本月更新](docs/updates/2026-12.md)
 
 [![Version](https://img.shields.io/badge/Version-V2.5-0891b2?style=flat-square)](https://www.jarvis-ai-club.com)
 [![Website](https://img.shields.io/badge/Website-在线体验-059669?style=flat-square)](https://www.jarvis-ai-club.com)
@@ -19,15 +19,33 @@ Jarvis-FootBall 是一个足球赛事数据与 AI 分析平台。你可以从赛
 
 **本仓库用于产品介绍、公开使用指南和更新动态。完整产品请在官网体验。**
 
-## 2026 年 10 月 · V2.5 产品动态
+## 最新产品动态 · V2.5
+
+### 2026 年 12 月
+
+- **赛事广场**：优化分析入口与预测展开方式，完赛后的预测、爆冷分析、庄家趋势展示更易读。
+- **邀请中心**：好友注册成功、奖励到账后会收到站内消息提醒，可在「我的权益」中查看。
+- **会员福利**：更新会员福利展示与权益对比说明。
+
+查看 [12 月更新详情 →](docs/updates/2026-12.md)
+
+### 2026 年 11 月
+
+- **赛事广场**：新增让球推荐展示，进行中比赛的状态与分钟信息更清晰。
+- **模型大厅**：新增北单、融合预测等浏览入口，导航结构更清晰。
+- **精选与方案大厅**：新增精选方案分类浏览、比分精选与半全场分栏，可联动打票计算。
+- **会员体验**：首月体验、兑换码与支付状态展示优化。
+
+查看 [11 月更新详情 →](docs/updates/2026-11.md)
+
+### 2026 年 10 月
 
 - **赛事广场**：早场模型与影子模型对照展示，结合比赛状态、盘口与详情入口浏览赛事。
 - **模型大厅**：集中浏览不同分析模块及历史表现；开放状态以官网各入口标识为准。
 - **全球赛事**：提供赛事中心、联赛资料、球队资料、球员资料和对阵比较。
 - **比赛详情**：按栏目查看概览、交锋、技术统计、阵容、伤停、事件等资料，并支持内外来源切换。
-- **阅读体验**：持续完善移动端布局、明暗主题、数据状态提示与会员内容说明。
 
-查看 [10 月更新详情与体验路线 →](docs/updates/2026-10.md)
+查看 [10 月更新详情 →](docs/updates/2026-10.md)
 
 > 功能可用性取决于赛事数据覆盖、账号权限和官网当前开放状态。V2.5 是产品展示版本号。
 
@@ -39,6 +57,7 @@ Jarvis-FootBall 是一个足球赛事数据与 AI 分析平台。你可以从赛
 | 浏览不同模型与历史表现 | [模型大厅](https://www.jarvis-ai-club.com/#/models) |
 | 查赛程、联赛、球队、球员和对阵资料 | [全球赛事](https://www.jarvis-ai-club.com/#/data-center) |
 | 浏览方案内容 | [方案大厅](https://www.jarvis-ai-club.com/#/plan-hall) |
+| 浏览精选方案 | [精选方案](https://www.jarvis-ai-club.com/#/plans-selected) |
 | 查看公开表现记录 | [公开战绩](https://www.jarvis-ai-club.com/#/performance) |
 | 查看会员权益 | [加入会员](https://www.jarvis-ai-club.com/#/join) |
 | 提出产品建议或联系团队 | [联系我们](https://www.jarvis-ai-club.com/#/contact) |
@@ -60,7 +79,7 @@ Jarvis-FootBall 是一个足球赛事数据与 AI 分析平台。你可以从赛
 ## 仓库内容与边界
 
 - `README.md`：产品介绍与官网入口。
-- `docs/updates/`：按月整理的公开产品动态。
+- `docs/updates/`：按月整理的公开产品动态（10 月、11 月、12 月）。
 - [快速开始](docs/QUICKSTART.md)：官网浏览路线与常见问题。
 - [公开说明](docs/METHODOLOGY.md)：内容范围与结果阅读原则。
 - `demo/`：此前已公开的独立教学示例，不代表 V2.5 生产模型，也不用于复现官网结果。

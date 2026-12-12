@@ -28,4 +28,4 @@
 **如何反馈问题？**
 文档与公开链接问题可提交 Issue；账号、会员或个人信息相关问题请使用 [官网联系入口](https://www.jarvis-ai-club.com/#/contact)。
 
-[本月更新](updates/2026-10.md) · [返回项目介绍](../README.md)
+[本月更新](updates/2026-12.md) · [返回项目介绍](../README.md)
